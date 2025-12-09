@@ -1,0 +1,335 @@
+S.No,Team 1,Team 2,Winner,Margin,Ground,Match Date,Scorecard,Season
+1,England,Australia,drawn,,Manchester,"Jul 10-12, 1884",Test # 14,1884
+2,England,Australia,England,inns & 5 runs,Lord's,"Jul 21-23, 1884",Test # 15,1884
+3,England,Australia,drawn,,The Oval,"Aug 11-13, 1884",Test # 16,1884
+4,Australia,England,England,8 wickets,Adelaide,"Dec 12-16, 1884",Test # 17,1884/85
+5,Australia,England,England,10 wickets,Melbourne,"Jan 1-5, 1885",Test # 18,1884/86
+6,Australia,England,Australia,6 runs,Sydney,"Feb 20-24, 1885",Test # 19,1884/87
+7,Australia,England,Australia,8 wickets,Sydney,"Mar 14-17, 1885",Test # 20,1884/88
+8,Australia,England,England,inns & 98 runs,Melbourne,"Mar 21-25, 1885",Test # 21,1884/89
+9,England,Australia,England,4 wickets,Manchester,"Jul 5-7, 1886",Test # 22,1886
+10,England,Australia,England,inns & 106 runs,Lord's,"Jul 19-21, 1886",Test # 23,1886
+11,England,Australia,England,inns & 217 runs,The Oval,"Aug 12-14, 1886",Test # 24,1886
+12,Australia,England,England,13 runs,Sydney,"Jan 28-31, 1887",Test # 25,1886/87
+13,Australia,England,England,71 runs,Sydney,"Feb 25-Mar 1, 1887",Test # 26,1886/88
+14,Australia,England,England,126 runs,Sydney,"Feb 10-15, 1888",Test # 27,1888
+15,England,Australia,Australia,61 runs,Lord's,"Jul 16-17, 1888",Test # 28,1888
+16,England,Australia,England,inns & 137 runs,The Oval,"Aug 13-14, 1888",Test # 29,1888
+17,England,Australia,abandoned,NULL,Manchester,"Aug 25-27, 1890",,1890
+18,England,Australia,England,7 wickets,Lord's,"Jul 21-23, 1890",Test # 33,1890
+19,England,Australia,England,2 wickets,The Oval,"Aug 11-12, 1890",Test # 34,1890
+20,Australia,England,Australia,54 runs,Melbourne,"Jan 1-6, 1892",Test # 35,1891/92
+21,Australia,England,Australia,72 runs,Sydney,"Jan 29-Feb 3, 1892",Test # 36,1891/92
+22,Australia,England,England,inns & 230 runs,Adelaide,"Mar 24-28, 1892",Test # 38,1891/92
+23,England,Australia,drawn,,Lord's,"Jul 17-19, 1893",Test # 39,1893
+24,England,Australia,England,inns & 43 runs,The Oval,"Aug 14-16, 1893",Test # 40,1893
+25,England,Australia,drawn,,Manchester,"Aug 24-26, 1893",Test # 41,1893
+26,Australia,England,England,10 runs,Sydney,"Dec 14-20, 1894",Test # 42,1894/95
+27,Australia,England,England,94 runs,Melbourne,"Dec 29, 1894 - Jan 3, 1895",Test # 43,1894/95
+28,Australia,England,Australia,382 runs,Adelaide,"Jan 11-15, 1895",Test # 44,1894/95
+29,Australia,England,Australia,inns & 147 runs,Sydney,"Feb 1-4, 1895",Test # 45,1894/95
+30,Australia,England,England,6 wickets,Melbourne,"Mar 1-6, 1895",Test # 46,1894/95
+31,England,Australia,England,6 wickets,Lord's,"Jun 22-24, 1896",Test # 50,1896
+32,England,Australia,Australia,3 wickets,Manchester,"Jul 16-18, 1896",Test # 51,1896
+33,England,Australia,England,66 runs,The Oval,"Aug 10-12, 1896",Test # 52,1896
+34,Australia,England,England,9 wickets,Sydney,"Dec 13-17, 1897",Test # 53,1897/98
+35,Australia,England,Australia,inns & 55 runs,Melbourne,"Jan 1-5, 1898",Test # 54,1897/98
+36,Australia,England,Australia,inns & 13 runs,Adelaide,"Jan 14-19, 1898",Test # 55,1897/98
+37,Australia,England,Australia,8 wickets,Melbourne,"Jan 29-Feb 2, 1898",Test # 56,1897/98
+38,Australia,England,Australia,6 wickets,Sydney,"Feb 26-Mar 2, 1898",Test # 57,1897/98
+39,England,Australia,drawn,,Nottingham,"Jun 1-3, 1899",Test # 60,1899
+40,England,Australia,Australia,10 wickets,Lord's,"Jun 15-17, 1899",Test # 61,1899
+41,England,Australia,drawn,,Leeds,"Jun 29-Jul 1, 1899",Test # 62,1899
+42,England,Australia,drawn,,Manchester,"Jul 17-19, 1899",Test # 63,1899
+43,England,Australia,drawn,,The Oval,"Aug 14-16, 1899",Test # 64,1899
+44,Australia,England,England,inns & 124 runs,Sydney,"Dec 13-16, 1901",Test # 65,1901/02
+45,Australia,England,Australia,229 runs,Melbourne,"Jan 1-4, 1902",Test # 66,1901/02
+46,Australia,England,Australia,4 wickets,Adelaide,"Jan 17-23, 1902",Test # 67,1901/02
+47,Australia,England,Australia,7 wickets,Sydney,"Feb 14-18, 1902",Test # 68,1901/02
+48,Australia,England,Australia,32 runs,Melbourne,"Feb 28-Mar 4, 1902",Test # 69,1901/02
+49,England,Australia,drawn,,Birmingham,"May 29-31, 1902",Test # 70,1902
+50,England,Australia,drawn,,Lord's,"Jun 12-14, 1902",Test # 71,1902
+51,England,Australia,Australia,143 runs,Sheffield,"Jul 3-5, 1902",Test # 72,1902
+52,England,Australia,Australia,3 runs,Manchester,"Jul 24-26, 1902",Test # 73,1902
+53,England,Australia,England,1 wicket,The Oval,"Aug 11-13, 1902",Test # 74,1902
+54,Australia,England,England,5 wickets,Sydney,"Dec 11-17, 1903",Test # 78,1903/04
+55,Australia,England,England,185 runs,Melbourne,"Jan 1-5, 1904",Test # 79,1903/04
+56,Australia,England,Australia,216 runs,Adelaide,"Jan 15-20, 1904",Test # 80,1903/04
+57,Australia,England,England,157 runs,Sydney,"Feb 26-Mar 3, 1904",Test # 81,1903/04
+58,Australia,England,Australia,218 runs,Melbourne,"Mar 5-8, 1904",Test # 82,1903/04
+59,England,Australia,England,213 runs,Nottingham,"May 29-31, 1905",Test # 83,1905
+60,England,Australia,drawn,,Lord's,"Jun 15-17, 1905",Test # 84,1905
+61,England,Australia,drawn,,Leeds,"Jul 3-5, 1905",Test # 85,1905
+62,England,Australia,England,inns & 80 runs,Manchester,"Jul 24-26, 1905",Test # 86,1905
+63,England,Australia,drawn,,The Oval,"Aug 14-16, 1905",Test # 87,1905
+64,Australia,England,Australia,2 wickets,Sydney,"Dec 13-19, 1907",Test # 96,1907/08
+65,Australia,England,England,1 wicket,Melbourne,"Jan 1-7, 1908",Test # 97,1907/08
+66,Australia,England,Australia,245 runs,Adelaide,"Jan 10-16, 1908",Test # 98,1907/08
+67,Australia,England,Australia,308 runs,Melbourne,"Feb 7-11, 1908",Test # 99,1907/08
+68,Australia,England,Australia,49 runs,Sydney,"Feb 21-27, 1908",Test # 100,1907/08
+69,England,Australia,England,10 wickets,Birmingham,"May 27-29, 1909",Test # 101,1909
+70,England,Australia,Australia,9 wickets,Lord's,"Jun 14-16, 1909",Test # 102,1909
+71,England,Australia,Australia,126 runs,Leeds,"Jul 1-3, 1909",Test # 103,1909
+72,England,Australia,drawn,,Manchester,"Jul 26-28, 1909",Test # 104,1909
+73,England,Australia,drawn,,The Oval,"Aug 9-11, 1909",Test # 105,1909
+74,Australia,England,Australia,146 runs,Sydney,"Dec 15-21, 1911",Test # 116,1911/12
+75,Australia,England,England,8 wickets,Melbourne,"Dec 30, 1911 - Jan 3, 1912",Test # 117,1911/12
+76,Australia,England,England,7 wickets,Adelaide,"Jan 12-17, 1912",Test # 118,1911/12
+77,Australia,England,England,inns & 225 runs,Melbourne,"Feb 9-13, 1912",Test # 119,1911/12
+78,Australia,England,England,70 runs,Sydney,"Feb 23-Mar 1, 1912",Test # 120,1911/12
+79,England,Australia,drawn,,Lord's,"Jun 24-26, 1912",Test # 123,1912
+80,England,Australia,drawn,,Manchester,"Jul 29-31, 1912",Test # 126,1912
+81,England,Australia,England,244 runs,The Oval,"Aug 19-22, 1912",Test # 129,1912
+82,Australia,England,Australia,377 runs,Sydney,"Dec 17-22, 1920",Test # 135,1920/21
+83,Australia,England,Australia,inns & 91 runs,Melbourne,"Dec 31, 1920 - Jan 4, 1921",Test # 136,1920/21
+84,Australia,England,Australia,119 runs,Adelaide,"Jan 14-20, 1921",Test # 137,1920/21
+85,Australia,England,Australia,8 wickets,Melbourne,"Feb 11-16, 1921",Test # 138,1920/21
+86,Australia,England,Australia,9 wickets,Sydney,"Feb 25-Mar 1, 1921",Test # 139,1920/21
+87,England,Australia,Australia,10 wickets,Nottingham,"May 28-30, 1921",Test # 140,1921
+88,England,Australia,Australia,8 wickets,Lord's,"Jun 11-14, 1921",Test # 141,1921
+89,England,Australia,Australia,219 runs,Leeds,"Jul 2-5, 1921",Test # 142,1921
+90,England,Australia,drawn,,Manchester,"Jul 23-26, 1921",Test # 143,1921
+91,England,Australia,drawn,,The Oval,"Aug 13-16, 1921",Test # 144,1921
+92,Australia,England,Australia,193 runs,Sydney,"Dec 19-27, 1924",Test # 158,1924/25
+93,Australia,England,Australia,81 runs,Melbourne,"Jan 1-8, 1925",Test # 159,1924/25
+94,Australia,England,Australia,11 runs,Adelaide,"Jan 16-23, 1925",Test # 160,1924/25
+95,Australia,England,England,inns & 29 runs,Melbourne,"Feb 13-18, 1925",Test # 161,1924/25
+96,Australia,England,Australia,307 runs,Sydney,"Feb 27-Mar 4, 1925",Test # 162,1924/25
+97,England,Australia,drawn,,Nottingham,"Jun 12-15, 1926",Test # 163,1926
+98,England,Australia,drawn,,Lord's,"Jun 26-29, 1926",Test # 164,1926
+99,England,Australia,drawn,,Leeds,"Jul 10-13, 1926",Test # 165,1926
+100,England,Australia,drawn,,Manchester,"Jul 24-27, 1926",Test # 166,1926
+101,England,Australia,England,289 runs,The Oval,"Aug 14-18, 1926",Test # 167,1926
+102,Australia,England,England,675 runs,Brisbane,"Nov 30-Dec 5, 1928",Test # 176,1928/29
+103,Australia,England,England,8 wickets,Sydney,"Dec 14-20, 1928",Test # 177,1928/29
+104,Australia,England,England,3 wickets,Melbourne,"Dec 29, 1928 - Jan 5, 1929",Test # 178,1928/29
+105,Australia,England,England,12 runs,Adelaide,"Feb 1-8, 1929",Test # 179,1928/29
+106,Australia,England,Australia,5 wickets,Melbourne,"Mar 8-16, 1929",Test # 180,1928/29
+107,England,Australia,England,93 runs,Nottingham,"Jun 13-17, 1930",Test # 194,1930
+108,England,Australia,Australia,7 wickets,Lord's,"Jun 27-Jul 1, 1930",Test # 195,1930
+109,England,Australia,drawn,,Leeds,"Jul 11-15, 1930",Test # 196,1930
+110,England,Australia,drawn,,Manchester,"Jul 25-29, 1930",Test # 197,1930
+111,England,Australia,Australia,inns & 39 runs,The Oval,"Aug 16-22, 1930",Test # 198,1930
+112,Australia,England,England,10 wickets,Sydney,"Dec 2-7, 1932",Test # 220,1932/33
+113,Australia,England,Australia,111 runs,Melbourne,"Dec 30, 1932 - Jan 3, 1933",Test # 221,1932/33
+114,Australia,England,England,338 runs,Adelaide,"Jan 13-19, 1933",Test # 222,1932/33
+115,Australia,England,England,6 wickets,Brisbane,"Feb 10-16, 1933",Test # 223,1932/33
+116,Australia,England,England,8 wickets,Sydney,"Feb 23-28, 1933",Test # 224,1932/33
+117,England,Australia,Australia,238 runs,Nottingham,"Jun 8-12, 1934",Test # 233,1934
+118,England,Australia,England,inns & 38 runs,Lord's,"Jun 22-25, 1934",Test # 234,1934
+119,England,Australia,drawn,,Manchester,"Jul 6-10, 1934",Test # 235,1934
+120,England,Australia,drawn,,Leeds,"Jul 20-24, 1934",Test # 236,1934
+121,England,Australia,Australia,562 runs,The Oval,"Aug 18-22, 1934",Test # 237,1934
+122,Australia,England,England,322 runs,Brisbane,"Dec 4-9, 1936",Test # 255,1936/37
+123,Australia,England,England,inns & 22 runs,Sydney,"Dec 18-22, 1936",Test # 256,1936/37
+124,Australia,England,Australia,365 runs,Melbourne,"Jan 1-7, 1937",Test # 257,1936/37
+125,Australia,England,Australia,148 runs,Adelaide,"Jan 29-Feb 4, 1937",Test # 258,1936/37
+126,Australia,England,Australia,inns & 200 runs,Melbourne,"Feb 26-Mar 3, 1937",Test # 259,1936/37
+127,England,Australia,drawn,,Nottingham,"Jun 10-14, 1938",Test # 263,1938
+128,England,Australia,drawn,,Lord's,"Jun 24-28, 1938",Test # 264,1938
+129,England,Australia,abandoned,,Manchester,"Jul 8-12, 1938",Test # 264a,1938
+130,England,Australia,Australia,5 wickets,Leeds,"Jul 22-25, 1938",Test # 265,1938
+131,England,Australia,England,inns & 579 runs,The Oval,"Aug 20-24, 1938",Test # 266,1938
+132,Australia,England,Australia,inns & 332 runs,Brisbane,"Nov 29-Dec 4, 1946",Test # 279,1946/47
+133,Australia,England,Australia,inns & 33 runs,Sydney,"Dec 13-19, 1946",Test # 280,1946/47
+134,Australia,England,drawn,,Melbourne,"Jan 1-7, 1947",Test # 281,1946/47
+135,Australia,England,drawn,,Adelaide,"Jan 31-Feb 6, 1947",Test # 282,1946/47
+136,Australia,England,Australia,5 wickets,Sydney,"Feb 28-Mar 5, 1947",Test # 283,1946/47
+137,England,Australia,Australia,8 wickets,Nottingham,"Jun 10-15, 1948",Test # 299,1948
+138,England,Australia,Australia,409 runs,Lord's,"Jun 24-29, 1948",Test # 300,1948
+139,England,Australia,drawn,,Manchester,"Jul 8-13, 1948",Test # 301,1948
+140,England,Australia,Australia,7 wickets,Leeds,"Jul 22-27, 1948",Test # 302,1948
+141,England,Australia,Australia,inns & 149 runs,The Oval,"Aug 14-18, 1948",Test # 303,1948
+142,Australia,England,Australia,70 runs,Brisbane,"Dec 1-5, 1950",Test # 327,1950/51
+143,Australia,England,Australia,28 runs,Melbourne,"Dec 22-27, 1950",Test # 328,1950/51
+144,Australia,England,Australia,inns & 13 runs,Sydney,"Jan 5-9, 1951",Test # 329,1950/51
+145,Australia,England,Australia,274 runs,Adelaide,"Feb 2-8, 1951",Test # 330,1950/51
+146,Australia,England,England,8 wickets,Melbourne,"Feb 23-28, 1951",Test # 331,1950/51
+147,England,Australia,drawn,,Nottingham,"Jun 11-16, 1953",Test # 372,1953
+148,England,Australia,drawn,,Lord's,"Jun 25-30, 1953",Test # 373,1953
+149,England,Australia,drawn,,Manchester,"Jul 9-14, 1953",Test # 374,1953
+150,England,Australia,drawn,,Leeds,"Jul 23-28, 1953",Test # 375,1953
+151,England,Australia,England,8 wickets,The Oval,"Aug 15-19, 1953",Test # 376,1953
+152,Australia,England,Australia,inns & 154 runs,Brisbane,"Nov 26-Dec 1, 1954",Test # 391,1954/55
+153,Australia,England,England,38 runs,Sydney,"Dec 17-22, 1954",Test # 392,1954/55
+154,Australia,England,England,128 runs,Melbourne,"Dec 31, 1954 - Jan 5, 1955",Test # 393,1954/55
+155,Australia,England,England,5 wickets,Adelaide,"Jan 28-Feb 2, 1955",Test # 396,1954/55
+156,Australia,England,drawn,,Sydney,"Feb 25-Mar 3, 1955",Test # 399,1954/55
+157,England,Australia,drawn,,Nottingham,"Jun 7-12, 1956",Test # 425,1956
+158,England,Australia,Australia,185 runs,Lord's,"Jun 21-26, 1956",Test # 426,1956
+159,England,Australia,England,inns & 42 runs,Leeds,"Jul 12-17, 1956",Test # 427,1956
+160,England,Australia,England,inns & 170 runs,Manchester,"Jul 26-31, 1956",Test # 428,1956
+161,England,Australia,drawn,,The Oval,"Aug 23-28, 1956",Test # 429,1956
+162,Australia,England,Australia,8 wickets,Brisbane,"Dec 5-10, 1958",Test # 460,1958/59
+163,Australia,England,Australia,8 wickets,Melbourne,"Dec 31, 1958 - Jan 5, 1959",Test # 462,1958/59
+164,Australia,England,drawn,,Sydney,"Jan 9-15, 1959",Test # 464,1958/59
+165,Australia,England,Australia,10 wickets,Adelaide,"Jan 30-Feb 5, 1959",Test # 466,1958/59
+166,Australia,England,Australia,9 wickets,Melbourne,"Feb 13-18, 1959",Test # 468,1958/59
+167,England,Australia,drawn,,Birmingham,"Jun 8-13, 1961",Test # 507,1961
+168,England,Australia,Australia,5 wickets,Lord's,"Jun 22-26, 1961",Test # 508,1961
+169,England,Australia,England,8 wickets,Leeds,"Jul 6-8, 1961",Test # 509,1961
+170,England,Australia,Australia,54 runs,Manchester,"Jul 27-Aug 1, 1961",Test # 510,1961
+171,England,Australia,drawn,,The Oval,"Aug 17-22, 1961",Test # 511,1961
+172,Australia,England,drawn,,Brisbane,"Nov 30-Dec 5, 1962",Test # 535,1962/63
+173,Australia,England,England,7 wickets,Melbourne,"Dec 29, 1962 - Jan 3, 1963",Test # 536,1962/63
+174,Australia,England,Australia,8 wickets,Sydney,"Jan 11-15, 1963",Test # 537,1962/63
+175,Australia,England,drawn,,Adelaide,"Jan 25-30, 1963",Test # 538,1962/63
+176,Australia,England,drawn,,Sydney,"Feb 15-20, 1963",Test # 539,1962/63
+177,England,Australia,drawn,,Nottingham,"Jun 4-9, 1964",Test # 561,1964
+178,England,Australia,drawn,,Lord's,"Jun 18-23, 1964",Test # 562,1964
+179,England,Australia,Australia,7 wickets,Leeds,"Jul 2-6, 1964",Test # 563,1964
+180,England,Australia,drawn,,Manchester,"Jul 23-28, 1964",Test # 564,1964
+181,England,Australia,drawn,,The Oval,"Aug 13-18, 1964",Test # 565,1964
+182,Australia,England,drawn,,Brisbane,"Dec 10-15, 1965",Test # 597,1965/66
+183,Australia,England,drawn,,Melbourne,"Dec 30, 1965 - Jan 4, 1966",Test # 598,1965/66
+184,Australia,England,England,inns & 93 runs,Sydney,"Jan 7-11, 1966",Test # 599,1965/66
+185,Australia,England,Australia,inns & 9 runs,Adelaide,"Jan 28-Feb 1, 1966",Test # 600,1965/66
+186,Australia,England,drawn,,Melbourne,"Feb 11-16, 1966",Test # 601,1965/66
+187,England,Australia,Australia,159 runs,Manchester,"Jun 6-11, 1968",Test # 637,1968
+188,England,Australia,drawn,,Lord's,"Jun 20-25, 1968",Test # 638,1968
+189,England,Australia,drawn,,Birmingham,"Jul 11-16, 1968",Test # 639,1968
+190,England,Australia,drawn,,Leeds,"Jul 25-30, 1968",Test # 640,1968
+191,England,Australia,England,226 runs,The Oval,"Aug 22-27, 1968",Test # 641,1968
+192,Australia,England,drawn,,Brisbane,"Nov 27-Dec 2, 1970",Test # 674,1970/71
+193,Australia,England,drawn,,Perth,"Dec 11-16, 1970",Test # 675,1970/71
+194,Australia,England,abandoned,,Melbourne,"Dec 31, 1970 - Jan 5, 1971",Test # 675a,1970/71
+195,Australia,England,England,299 runs,Sydney,"Jan 9-14, 1971",Test # 676,1970/71
+196,Australia,England,drawn,,Melbourne,"Jan 21-26, 1971",Test # 677,1970/71
+197,Australia,England,drawn,,Adelaide,"Jan 29-Feb 3, 1971",Test # 678,1970/71
+198,Australia,England,England,62 runs,Sydney,"Feb 12-17, 1971",Test # 679,1970/71
+199,England,Australia,England,89 runs,Manchester,"Jun 8-13, 1972",Test # 698,1972
+200,England,Australia,Australia,8 wickets,Lord's,"Jun 22-26, 1972",Test # 699,1972
+201,England,Australia,drawn,,Nottingham,"Jul 13-18, 1972",Test # 700,1972
+202,England,Australia,England,9 wickets,Leeds,"Jul 27-29, 1972",Test # 701,1972
+203,England,Australia,Australia,5 wickets,The Oval,"Aug 10-16, 1972",Test # 702,1972
+204,Australia,England,Australia,166 runs,Brisbane,"Nov 29-Dec 4, 1974",Test # 746,1974/75
+205,Australia,England,Australia,9 wickets,Perth,"Dec 13-17, 1974",Test # 748,1974/75
+206,Australia,England,drawn,,Melbourne,"Dec 26-31, 1974",Test # 749,1974/75
+207,Australia,England,Australia,171 runs,Sydney,"Jan 4-9, 1975",Test # 751,1974/75
+208,Australia,England,Australia,163 runs,Adelaide,"Jan 25-30, 1975",Test # 754,1974/75
+209,Australia,England,England,inns & 4 runs,Melbourne,"Feb 8-13, 1975",Test # 755,1974/75
+210,England,Australia,Australia,inns & 85 runs,Birmingham,"Jul 10-14, 1975",Test # 760,1975
+211,England,Australia,drawn,,Lord's,"Jul 31-Aug 5, 1975",Test # 761,1975
+212,England,Australia,drawn,,Leeds,"Aug 14-19, 1975",Test # 762,1975
+213,England,Australia,drawn,,The Oval,"Aug 28-Sep 3, 1975",Test # 763,1975
+214,England,Australia,drawn,,Lord's,"Jun 16-21, 1977",Test # 804,1977
+215,England,Australia,England,9 wickets,Manchester,"Jul 7-12, 1977",Test # 805,1977
+216,England,Australia,England,7 wickets,Nottingham,"Jul 28-Aug 2, 1977",Test # 806,1977
+217,England,Australia,England,inns & 85 runs,Leeds,"Aug 11-15, 1977",Test # 807,1977
+218,England,Australia,drawn,,The Oval,"Aug 25-30, 1977",Test # 808,1977
+219,Australia,England,England,7 wickets,Brisbane,"Dec 1-6, 1978",Test # 834,1978/79
+220,Australia,England,England,166 runs,Perth,"Dec 15-20, 1978",Test # 836,1978/79
+221,Australia,England,Australia,103 runs,Melbourne,"Dec 29, 1978 - Jan 3, 1979",Test # 838,1978/79
+222,Australia,England,England,93 runs,Sydney,"Jan 6-11, 1979",Test # 840,1978/79
+223,Australia,England,England,205 runs,Adelaide,"Jan 27-Feb 1, 1979",Test # 843,1978/79
+224,Australia,England,England,9 wickets,Sydney,"Feb 10-14, 1979",Test # 846,1978/79
+225,England,Australia,Australia,4 wickets,Nottingham,"Jun 18-21, 1981",Test # 903,1981
+226,England,Australia,drawn,,Lord's,"Jul 2-7, 1981",Test # 904,1981
+227,England,Australia,England,18 runs,Leeds,"Jul 16-21, 1981",Test # 905,1981
+228,England,Australia,England,29 runs,Birmingham,"Jul 30-Aug 2, 1981",Test # 906,1981
+229,England,Australia,England,103 runs,Manchester,"Aug 13-17, 1981",Test # 907,1981
+230,England,Australia,drawn,,The Oval,"Aug 27-Sep 1, 1981",Test # 908,1981
+231,Australia,England,drawn,,Perth,"Nov 12-17, 1982",Test # 938,1982/83
+232,Australia,England,Australia,7 wickets,Brisbane,"Nov 26-Dec 1, 1982",Test # 939,1982/83
+233,Australia,England,Australia,8 wickets,Adelaide,"Dec 10-15, 1982",Test # 940,1982/83
+234,Australia,England,England,3 runs,Melbourne,"Dec 26-30, 1982",Test # 943,1982/83
+235,Australia,England,drawn,,Sydney,"Jan 2-7, 1983",Test # 944,1982/83
+236,England,Australia,England,5 wickets,Leeds,"Jun 13-18, 1985",Test # 1017,1985
+237,England,Australia,Australia,4 wickets,Lord's,"Jun 27-Jul 2, 1985",Test # 1018,1985
+238,England,Australia,drawn,,Nottingham,"Jul 11-16, 1985",Test # 1019,1985
+239,England,Australia,drawn,,Manchester,"Aug 1-6, 1985",Test # 1020,1985
+240,England,Australia,England,inns & 118 runs,Birmingham,"Aug 15-20, 1985",Test # 1021,1985
+241,England,Australia,England,inns & 94 runs,The Oval,"Aug 29-Sep 2, 1985",Test # 1022,1985
+242,Australia,England,England,7 wickets,Brisbane,"Nov 14-19, 1986",Test # 1057,1986/87
+243,Australia,England,drawn,,Perth,"Nov 28-Dec 3, 1986",Test # 1059,1986/87
+244,Australia,England,drawn,,Adelaide,"Dec 12-16, 1986",Test # 1060,1986/87
+245,Australia,England,England,inns & 14 runs,Melbourne,"Dec 26-28, 1986",Test # 1062,1986/87
+246,Australia,England,Australia,55 runs,Sydney,"Jan 10-15, 1987",Test # 1065,1986/87
+247,England,Australia,Australia,210 runs,Leeds,"Jun 8-13, 1989",Test # 1121,1989
+248,England,Australia,Australia,6 wickets,Lord's,"Jun 22-27, 1989",Test # 1122,1989
+249,England,Australia,drawn,,Birmingham,"Jul 6-11, 1989",Test # 1123,1989
+250,England,Australia,Australia,9 wickets,Manchester,"Jul 27-Aug 1, 1989",Test # 1124,1989
+251,England,Australia,Australia,inns & 180 runs,Nottingham,"Aug 10-14, 1989",Test # 1125,1989
+252,England,Australia,drawn,,The Oval,"Aug 24-29, 1989",Test # 1126,1989
+253,Australia,England,Australia,10 wickets,Brisbane,"Nov 23-25, 1990",Test # 1155,1990/91
+254,Australia,England,Australia,8 wickets,Melbourne,"Dec 26-30, 1990",Test # 1159,1990/91
+255,Australia,England,drawn,,Sydney,"Jan 4-8, 1991",Test # 1160,1990/91
+256,Australia,England,drawn,,Adelaide,"Jan 25-29, 1991",Test # 1161,1990/91
+257,Australia,England,Australia,9 wickets,Perth,"Feb 1-5, 1991",Test # 1163,1990/91
+258,England,Australia,Australia,179 runs,Manchester,"Jun 3-7, 1993",Test # 1223,1993
+259,England,Australia,Australia,inns & 62 runs,Lord's,"Jun 17-21, 1993",Test # 1224,1993
+260,England,Australia,drawn,,Nottingham,"Jul 1-6, 1993",Test # 1225,1993
+261,England,Australia,Australia,inns & 148 runs,Leeds,"Jul 22-26, 1993",Test # 1227,1993
+262,England,Australia,Australia,8 wickets,Birmingham,"Aug 5-9, 1993",Test # 1230,1993
+263,England,Australia,England,161 runs,The Oval,"Aug 19-23, 1993",Test # 1231,1993
+264,Australia,England,Australia,184 runs,Brisbane,"Nov 25-29, 1994",Test # 1275,1994/95
+265,Australia,England,Australia,295 runs,Melbourne,"Dec 24-29, 1994",Test # 1279,1994/95
+266,Australia,England,drawn,,Sydney,"Jan 1-5, 1995",Test # 1281,1994/95
+267,Australia,England,England,106 runs,Adelaide,"Jan 26-30, 1995",Test # 1284,1994/95
+268,Australia,England,Australia,329 runs,Perth,"Feb 3-7, 1995",Test # 1287,1994/95
+269,England,Australia,England,9 wickets,Birmingham,"Jun 5-8, 1997",Test # 1368,1997
+270,England,Australia,drawn,,Lord's,"Jun 19-23, 1997",Test # 1370,1997
+271,England,Australia,Australia,268 runs,Manchester,"Jul 3-7, 1997",Test # 1372,1997
+272,England,Australia,Australia,inns & 61 runs,Leeds,"Jul 24-28, 1997",Test # 1373,1997
+273,England,Australia,Australia,264 runs,Nottingham,"Aug 7-10, 1997",Test # 1375,1997
+274,England,Australia,England,19 runs,The Oval,"Aug 21-23, 1997",Test # 1377,1997
+275,Australia,England,drawn,,Brisbane,"Nov 20-24, 1998",Test # 1428,1998/99
+276,Australia,England,Australia,7 wickets,Perth,"Nov 28-30, 1998",Test # 1431,1998/99
+277,Australia,England,Australia,205 runs,Adelaide,"Dec 11-15, 1998",Test # 1434,1998/99
+278,Australia,England,England,12 runs,Melbourne,"Dec 26-29, 1998",Test # 1436,1998/99
+279,Australia,England,Australia,98 runs,Sydney,"Jan 2-5, 1999",Test # 1439,1998/99
+280,England,Australia,Australia,inns & 118 runs,Birmingham,"Jul 5-8, 2001",Test # 1550,2001
+281,England,Australia,Australia,8 wickets,Lord's,"Jul 19-22, 2001",Test # 1552,2001
+282,England,Australia,Australia,7 wickets,Nottingham,"Aug 2-4, 2001",Test # 1554,2001
+283,England,Australia,England,6 wickets,Leeds,"Aug 16-20, 2001",Test # 1556,2001
+284,England,Australia,Australia,inns & 25 runs,The Oval,"Aug 23-27, 2001",Test # 1558,2001
+285,Australia,England,Australia,384 runs,Brisbane,"Nov 7-10, 2002",Test # 1623,2002/03
+286,Australia,England,Australia,inns & 51 runs,Adelaide,"Nov 21-24, 2002",Test # 1628,2002/03
+287,Australia,England,Australia,inns & 48 runs,Perth,"Nov 29-Dec 1, 2002",Test # 1629,2002/03
+288,Australia,England,Australia,5 wickets,Melbourne,"Dec 26-30, 2002",Test # 1634,2002/03
+289,Australia,England,England,225 runs,Sydney,"Jan 2-6, 2003",Test # 1636,2002/03
+290,England,Australia,Australia,239 runs,Lord's,"Jul 21-24, 2005",Test # 1756,2005
+291,England,Australia,England,2 runs,Birmingham,"Aug 4-7, 2005",Test # 1758,2005
+292,England,Australia,drawn,,Manchester,"Aug 11-15, 2005",Test # 1760,2005
+293,England,Australia,England,3 wickets,Nottingham,"Aug 25-28, 2005",Test # 1762,2005
+294,England,Australia,drawn,,The Oval,"Sep 8-12, 2005",Test # 1763,2005
+295,Australia,England,Australia,277 runs,Brisbane,"Nov 23-27, 2006",Test # 1817,2006/07
+296,Australia,England,Australia,6 wickets,Adelaide,"Dec 1-5, 2006",Test # 1819,2006/07
+297,Australia,England,Australia,206 runs,Perth,"Dec 14-18, 2006",Test # 1821,2006/07
+298,Australia,England,Australia,inns & 99 runs,Melbourne,"Dec 26-28, 2006",Test # 1824,2006/07
+299,Australia,England,Australia,10 wickets,Sydney,"Jan 2-5, 2007",Test # 1826,2006/07
+300,England,Australia,drawn,,Cardiff,"Jul 8-12, 2009",Test # 1922,2009
+301,England,Australia,England,115 runs,Lord's,"Jul 16-20, 2009",Test # 1925,2009
+302,England,Australia,drawn,,Birmingham,"Jul 30-Aug 3, 2009",Test # 1928,2009
+303,England,Australia,Australia,inns & 80 runs,Leeds,"Aug 7-9, 2009",Test # 1929,2009
+304,England,Australia,England,197 runs,The Oval,"Aug 20-23, 2009",Test # 1931,2009
+305,Australia,England,drawn,,Brisbane,"Nov 25-29, 2010",Test # 1981,2010/11
+306,Australia,England,England,inns & 71 runs,Adelaide,"Dec 3-7, 2010",Test # 1983,2010/11
+307,Australia,England,Australia,267 runs,Perth,"Dec 16-19, 2010",Test # 1984,2010/11
+308,Australia,England,England,inns & 157 runs,Melbourne,"Dec 26-29, 2010",Test # 1986,2010/11
+309,Australia,England,England,inns & 83 runs,Sydney,"Jan 3-7, 2011",Test # 1989,2010/11
+310,England,Australia,England,14 runs,Nottingham,"Jul 10-14, 2013",Test # 2090,2013
+311,England,Australia,England,347 runs,Lord's,"Jul 18-21, 2013",Test # 2091,2013
+312,England,Australia,drawn,,Manchester,"Aug 1-5, 2013",Test # 2092,2013
+313,England,Australia,England,74 runs,Chester-le-Street,"Aug 9-12, 2013",Test # 2093,2013
+314,England,Australia,drawn,,The Oval,"Aug 21-25, 2013",Test # 2094,2013
+315,Australia,England,Australia,381 runs,Brisbane,"Nov 21-24, 2013",Test # 2103,2013/14
+316,Australia,England,Australia,218 runs,Adelaide,"Dec 5-9, 2013",Test # 2105,2013/14
+317,Australia,England,Australia,150 runs,Perth,"Dec 13-17, 2013",Test # 2107,2013/14
+318,Australia,England,Australia,8 wickets,Melbourne,"Dec 26-29, 2013",Test # 2110,2013/14
+319,Australia,England,Australia,281 runs,Sydney,"Jan 3-5, 2014",Test # 2113,2013/14
+320,England,Australia,England,169 runs,Cardiff,"Jul 8-11, 2015",Test # 2170,2015
+321,England,Australia,Australia,405 runs,Lord's,"Jul 16-19, 2015",Test # 2171,2015
+322,England,Australia,England,8 wickets,Birmingham,"Jul 29-31, 2015",Test # 2173,2015
+323,England,Australia,England,inns & 78 runs,Nottingham,"Aug 6-8, 2015",Test # 2175,2015
+324,England,Australia,Australia,inns & 46 runs,The Oval,"Aug 20-23, 2015",Test # 2178,2015
+325,Australia,England,Australia,10 wickets,Brisbane,"Nov 23-27, 2017",Test # 2282,2017/18
+326,Australia,England,Australia,120 runs,Adelaide,"Dec 2-6, 2017",Test # 2285,2017/18
+327,Australia,England,Australia,inns & 41 runs,Perth,"Dec 14-18, 2017",Test # 2288,2017/18
+328,Australia,England,drawn,,Melbourne,"Dec 26-30, 2017",Test # 2289,2017/18
+329,Australia,England,Australia,inns & 123 runs,Sydney,"Jan 4-8, 2018",Test # 2291,2017/18
+330,England,Australia,Australia,251 runs,Birmingham,"Aug 1-5, 2019",Test # 2353,2019
+331,England,Australia,drawn,,Lord's,"Aug 14-18, 2019",Test # 2355,2019
+332,England,Australia,England,1 wicket,Leeds,"Aug 22-25, 2019",Test # 2357,2019
+333,England,Australia,Australia,185 runs,Manchester,"Sep 4-8, 2019",Test # 2360,2019
+334,England,Australia,England,135 runs,The Oval,"Sep 12-15, 2019",Test # 2362,2019

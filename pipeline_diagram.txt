@@ -1,0 +1,33 @@
+           ┌───────────────┐
+           │ Raw Match Data│
+           └───────┬───────┘
+                   │
+                   ▼
+           ┌───────────────┐
+           │ Transform Data│
+           │(transform_data.py)│
+           └───────┬───────┘
+                   │
+                   ▼
+           ┌───────────────┐
+           │ Full Pipeline │
+           │(full_pipeline.py)│
+           └───────┬───────┘
+                   │
+                   ▼
+           ┌───────────────┐
+           │ Analytics     │
+           │(full_pipeline_analytics.py / season_performance.py)│
+           └───────┬───────┘
+                   │
+                   ▼
+           ┌───────────────┐
+           │ Visualizations│
+           │(visualize_ashes.py)│
+           └───────┬───────┘
+                   │
+                   ▼
+           ┌───────────────┐
+           │  Dashboard    │
+           │(ashes_dashboard.py)│
+           └───────────────┘

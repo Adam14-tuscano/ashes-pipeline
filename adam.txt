@@ -1,0 +1,81 @@
+🏏 Ashes Cricket Analysis Pipeline
+
+
+
+
+
+
+Overview
+
+This project analyzes historical Ashes cricket matches (Australia vs England) using a complete data pipeline.
+From raw match data to interactive dashboards, you can explore team performances, season-wise wins, and match statistics.
+
+Pipeline
+Raw Match Data
+      │
+      ▼
+Transform Data (transform_data.py)
+      │
+      ▼
+Full Pipeline (full_pipeline.py)
+      │
+      ▼
+Analytics (full_pipeline_analytics.py / season_performance.py)
+      │
+      ▼
+Visualizations (visualize_ashes.py)
+      │
+      ▼
+Interactive Dashboard (ashes_dashboard.py)
+
+Features
+
+Compute overall team performance and season-wise wins.
+
+Calculate team margin statistics and top wins per season.
+
+Generate visualizations using Matplotlib & Seaborn.
+
+Launch an interactive Streamlit dashboard to explore the data dynamically.
+
+Installation
+
+Clone the repository and install dependencies:
+
+git clone <your-repo-url>
+cd ashes-pipeline
+pip install -r requirements.txt
+
+Usage
+
+Run the full data pipeline:
+
+python scripts/full_pipeline.py
+python scripts/full_pipeline_analytics.py
+
+
+Generate visualizations:
+
+python scripts/visualize_ashes.py
+
+
+Launch interactive dashboard:
+
+python -m streamlit run scripts/ashes_dashboard.py
+
+Folder Structure
+ashes-pipeline/
+│
+├─ data/
+│   ├─ raw/                # Raw match data
+│   └─ processed/          # Processed CSVs
+│
+├─ scripts/
+│   ├─ transform_data.py
+│   ├─ full_pipeline.py
+│   ├─ full_pipeline_analytics.py
+│   ├─ season_performance.py
+│   ├─ visualize_ashes.py
+│   └─ ashes_dashboard.py
+│
+└─ README.md
